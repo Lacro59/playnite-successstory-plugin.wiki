@@ -1,0 +1,39 @@
+# Differents resources disponible with DynamicResource
+| Name                       | Type          | Default       | Description                |
+| -------------------------- | ------------- | ------------- | -------------------------- |
+| Sc_HasData                 | bool          | false         | if have achievement data   |
+| Sc_Total                   | int           | 0             | total achievement          |
+| Sc_Unlocked                | int           | 0             | count achievement unlocked |
+| Sc_Locked                  | int           | 0             | count achievement locked   |
+
+
+# Code integration example with options "Custom theme integration"
+
+## Show a element if there is data
+```
+<Label Content="visible when has data" Tag="{DynamicResource Sc_HasData}" 
+       Visibility="{Binding RelativeSource={RelativeSource Self}, Path=Tag, Converter={StaticResource BooleanToVisibilityConverter}}" />
+```
+
+## Show graphic datetime unlock achievement
+```
+<StackPanel Name="PART_Achievements_Graphics" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/GsywkVh.png)
+
+## Show list with all achievements
+```
+<StackPanel Name="PART_Achievements_List" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/N5BVNk9.png)
+
+## Show progressbar
+```
+<StackPanel Name="PART_Achievements_ProgressBar" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/GvGzV1J.png)
+
+## Create a custom button what open plugin view
+```
+<Button Name="PART_ScCustomButton">your custom template here</Button>
+```
