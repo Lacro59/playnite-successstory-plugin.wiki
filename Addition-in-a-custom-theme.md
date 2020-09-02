@@ -3,8 +3,11 @@
 | -------------------------- | ------------- | ------------- | -------------------------- |
 | Sc_HasData                 | bool          | false         | if have achievement data   |
 | Sc_Total                   | int           | 0             | total achievement          |
+| Sc_TotalString             | string        | "0"           | total achievement          |
 | Sc_Unlocked                | int           | 0             | count achievement unlocked |
+| Sc_UnlockedString          | String        | "0"           | count achievement unlocked |
 | Sc_Locked                  | int           | 0             | count achievement locked   |
+| Sc_LockedString            | String        | "0"           | count achievement locked   |
 
 
 # Code integration example with options "Custom theme integration"
