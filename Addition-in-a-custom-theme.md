@@ -20,10 +20,10 @@
 <StackPanel Tag="{DynamicResource Sc_HasData}">
     <StackPanel.Style>
         <Style>
-            <Setter Property="Visibility" Value="Visible" />
+            <Setter Property="Control.Visibility" Value="Visible" />
             <Style.Triggers>
                 <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
-                    <Setter Property="Visibility" Value="Collapsed" />
+                    <Setter Property="Control.Visibility" Value="Collapsed" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
@@ -36,10 +36,10 @@
 <StackPanel Tag="{DynamicResource Sc_HasData}">
     <StackPanel.Style>
         <Style>
-            <Setter Property="Visibility" Value="Visible" />
+            <Setter Property="Control.Visibility" Value="Visible" />
             <Style.Triggers>
                 <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="{x:Null}">
-                    <Setter Property="Visibility" Value="Collapsed" />
+                    <Setter Property="Control.Visibility" Value="Collapsed" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
@@ -52,13 +52,13 @@
 <StackPanel Tag="{DynamicResource Sc_HasData}">
     <StackPanel.Style>
         <Style>
-            <Setter Property="Visibility" Value="Visible" />
+            <Setter Property="Control.Visibility" Value="Visible" />
             <Style.Triggers>
                 <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="{x:Null}">
-                    <Setter Property="Visibility" Value="Collapsed" />
+                    <Setter Property="Control.Visibility" Value="Collapsed" />
                 </DataTrigger>
                 <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
-                    <Setter Property="Visibility" Value="Collapsed" />
+                    <Setter Property="Control.Visibility" Value="Collapsed" />
                 </DataTrigger>
             </Style.Triggers>
         </Style>
