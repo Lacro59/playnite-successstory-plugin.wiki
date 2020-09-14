@@ -1,18 +1,20 @@
 # Differents resources disponible with DynamicResource
-| Name                       | Type          | Default       | Description                |
-| -------------------------- | ------------- | ------------- | -------------------------- |
-| Sc_HasData                 | bool          | false         | if have achievement data   |
-| Sc_Total                   | int           | 0             | total achievement          |
-| Sc_TotalDouble             | double        | 0             | total achievement          |
-| Sc_TotalString             | string        | "0"           | total achievement          |
-| Sc_Unlocked                | int           | 0             | count achievement unlocked |
-| Sc_UnlockedDouble          | double        | 0             | count achievement unlocked |
-| Sc_UnlockedString          | String        | "0"           | count achievement unlocked |
-| Sc_Locked                  | int           | 0             | count achievement locked   |
-| Sc_LockedDouble            | double        | 0             | count achievement locked   |
-| Sc_LockedString            | String        | "0"           | count achievement locked   |
+| Name                           | Type          | Default       | Description                |
+| ------------------------------ | ------------- | ------------- | -------------------------- |
+| Sc_HasData                     | bool          | false         | if have achievement data   |
+| Sc_Total                       | int           | 0             | total achievement          |
+| Sc_TotalDouble                 | double        | 0             | total achievement          |
+| Sc_TotalString                 | string        | "0"           | total achievement          |
+| Sc_Unlocked                    | int           | 0             | count achievement unlocked |
+| Sc_UnlockedDouble              | double        | 0             | count achievement unlocked |
+| Sc_UnlockedString              | String        | "0"           | count achievement unlocked |
+| Sc_Locked                      | int           | 0             | count achievement locked   |
+| Sc_LockedDouble                | double        | 0             | count achievement locked   |
+| Sc_LockedString                | String        | "0"           | count achievement locked   |
+| Sc_IntegrationShowGraphic      | bool          | false         | value from settings        |
+| Sc_IntegrationShowAchievements | bool          | false         | value from settings        |
+| Sc_IntegrationShowProgressBar  | bool          | false         | value from settings        |
 
-| Sc_LockedString            | String        | "0"           | count achievement locked   |
 
 # Code integration example with options "Custom theme integration"
 
@@ -84,6 +86,17 @@
 <StackPanel Name="PART_Achievements_ProgressBar" With="optional" Height="optional" />
 ```
 ![](https://i.imgur.com/GvGzV1J.png)
+
+## Show list compact unlocked
+```
+<StackPanel Name="PART_Achievements_ListCompactUnlocked" />
+```
+![](https://i.imgur.com/0Zq4NU8.png)
+## Show list compact unlocked
+```
+<StackPanel Name="PART_Achievements_ListCompactLocked" />
+```
+![](https://i.imgur.com/0M9UVqg.png)
 
 ## Create a custom button what open plugin view
 ```
