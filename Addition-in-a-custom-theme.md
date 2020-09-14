@@ -12,6 +12,7 @@
 | Sc_LockedDouble            | double        | 0             | count achievement locked   |
 | Sc_LockedString            | String        | "0"           | count achievement locked   |
 
+| Sc_LockedString            | String        | "0"           | count achievement locked   |
 
 # Code integration example with options "Custom theme integration"
 
