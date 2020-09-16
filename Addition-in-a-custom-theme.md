@@ -11,6 +11,7 @@
 | Sc_Locked                                     | int           | 0             | count achievement locked   |
 | Sc_LockedDouble                               | double        | 0             | count achievement locked   |
 | Sc_LockedString                               | String        | "0"           | count achievement locked   |
+| Sc_EnableIntegrationInCustomTheme             | bool          | false         | value from settings        |
 | Sc_IntegrationShowGraphic                     | bool          | true          | value from settings        |
 | Sc_IntegrationShowAchievements                | bool          | true          | value from settings        |
 | Sc_IntegrationShowProgressBar                 | bool          | true          | value from settings        |
