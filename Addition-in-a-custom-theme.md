@@ -2,6 +2,7 @@
 | Name                                          | Type          | Default       | Description                |
 | --------------------------------------------- | ------------- | ------------- | -------------------------- |
 | Sc_HasData                                    | bool          | false         | if have achievement data   |
+| Sc_Is100Percent                               | bool          | false         |                            |
 | Sc_Total                                      | int           | 0             | total achievement          |
 | Sc_TotalDouble                                | double        | 0             | total achievement          |
 | Sc_TotalString                                | string        | "0"           | total achievement          |
