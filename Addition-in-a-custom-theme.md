@@ -79,36 +79,54 @@
 </StackPanel>
 ```
 
-## Show graphic datetime unlock achievement
+## Show a button that open plugin view
 ```
-<StackPanel Name="PART_Achievements_Graphics" With="optional" Height="optional" />
+<StackPanel Name="PART_ScButtonWithJustIcon" With="optional" Height="optional" />
 ```
-![](https://i.imgur.com/GsywkVh.png)
+![](https://i.imgur.com/mU3mRdH.png)
 
-## Show list with all achievements
 ```
-<StackPanel Name="PART_Achievements_List" With="optional" Height="optional" />
+<StackPanel Name="PART_ScButtonWithTitle" With="optional" Height="optional" />
 ```
-![](https://i.imgur.com/N5BVNk9.png)
+![](https://i.imgur.com/Ul7aAY0.png)
 
-## Show progressbar
 ```
-<StackPanel Name="PART_Achievements_ProgressBar" With="optional" Height="optional" />
+<StackPanel Name="PART_ScButtonWithTitleAndDetails" With="optional" Height="optional" />
 ```
-![](https://i.imgur.com/GvGzV1J.png)
+![](https://i.imgur.com/K0qMIaW.png)
 
-## Show list compact unlocked
-```
-<StackPanel Name="PART_Achievements_ListCompactUnlocked" />
-```
-![](https://i.imgur.com/0Zq4NU8.png)
-## Show list compact unlocked
-```
-<StackPanel Name="PART_Achievements_ListCompactLocked" />
-```
-![](https://i.imgur.com/0M9UVqg.png)
 
 ## Create a custom button what open plugin view
 ```
 <Button Name="PART_ScCustomButton">your custom template here</Button>
 ```
+
+## Show graphic datetime unlock achievement
+```
+<StackPanel Name="PART_Achievements_Graphics" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/Q5OP2KS.png)
+
+## Show list with all achievements
+```
+<StackPanel Name="PART_Achievements_List" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/QB1w9Bd.png)
+
+## Show progressbar
+```
+<StackPanel Name="PART_Achievements_ProgressBar" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/ZiLKNaI.png)
+
+## Show list compact unlocked
+```
+<StackPanel Name="PART_Achievements_ListCompactUnlocked" />
+```
+![](https://i.imgur.com/pNpjr0A.png)
+
+## Show list compact locked
+```
+<StackPanel Name="PART_Achievements_ListCompactLocked" />
+```
+![](https://i.imgur.com/fGn8UZH.png)
