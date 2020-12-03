@@ -132,3 +132,10 @@ In full screen application only the differents resources are available.
 <StackPanel Name="PART_Achievements_ListCompactLocked" />
 ```
 ![](https://i.imgur.com/fGn8UZH.png)
+
+## Show list with user stats
+```
+<StackPanel Name="PART_ScUserStats" />
+```
+![](https://i.imgur.com/4Z0HFJP.png)
+
