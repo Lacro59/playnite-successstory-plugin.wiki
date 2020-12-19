@@ -119,7 +119,7 @@ In full screen application only the differents resources are available.
 ```
 <StackPanel Name="PART_Achievements_ListComptact" With="optional" Height="optional" />
 ```
-![]()
+![](https://i.imgur.com/SNQuXoa.png)
 
 ## Show progressbar
 ```
