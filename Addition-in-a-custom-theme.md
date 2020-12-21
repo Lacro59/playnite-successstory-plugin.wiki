@@ -141,13 +141,13 @@ In full screen application only the differents resources are available.
 
 ## Show list vertical compact unlocked
 ```
-<StackPanel Name="PART_Achievements_ListCompactVerticalUnlocked" />
+<StackPanel Name="PART_Achievements_ListCompactVerticalUnlocked" Height="mandatory" />
 ```
 ![](https://i.imgur.com/WHztnxN.png)
 
 ## Show list vertical compact locked
 ```
-<StackPanel Name="PART_Achievements_ListCompactVerticalLocked" />
+<StackPanel Name="PART_Achievements_ListCompactVerticalLocked" Height="mandatory" />
 ```
 ![](https://i.imgur.com/vJeFWjf.png)
 
