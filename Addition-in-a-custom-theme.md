@@ -121,6 +121,12 @@ In full screen application only the differents resources are available.
 ```
 ![](https://i.imgur.com/SNQuXoa.png)
 
+## Show compact list vertical with all achievements
+```
+<StackPanel Name="PART_Achievements_ListComptactVertical" Height="mandatory" />
+```
+![](https://i.imgur.com/wUuQZOc.png)
+
 ## Show progressbar
 ```
 <StackPanel Name="PART_Achievements_ProgressBar" With="optional" Height="optional" />
