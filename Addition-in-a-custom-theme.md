@@ -139,6 +139,18 @@ In full screen application only the differents resources are available.
 ```
 ![](https://i.imgur.com/fGn8UZH.png)
 
+## Show list vertical compact unlocked
+```
+<StackPanel Name="PART_Achievements_ListCompactVerticalUnlocked" />
+```
+![](https://i.imgur.com/WHztnxN.png)
+
+## Show list vertical compact locked
+```
+<StackPanel Name="PART_Achievements_ListCompactVerticalLocked" />
+```
+![](https://i.imgur.com/vJeFWjf.png)
+
 ## Show list with user stats
 ```
 <StackPanel Name="PART_ScUserStats" />
