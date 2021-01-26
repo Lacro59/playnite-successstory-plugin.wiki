@@ -1,6 +1,7 @@
 ## Configuration
 * [Configure Steam](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-Steam)
 * [Configure RetroAchievements](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-RetroAchievements)
+* [Configure  RPCS3](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-RPCS3)
 
 ## Custom theme
 * [Addition in a custom theme](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Addition-in-a-custom-theme)
