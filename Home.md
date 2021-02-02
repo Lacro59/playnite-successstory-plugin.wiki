@@ -1,3 +1,5 @@
+* [Use manual achievements](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Use-manual-achievements)
+
 ## Configuration
 * [Configure Steam](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-Steam)
 * [Configure RetroAchievements](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-RetroAchievements)
