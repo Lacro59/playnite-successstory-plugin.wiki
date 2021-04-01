@@ -6,20 +6,24 @@ The _SourceName_ for the plugin is **SuccessStory**
 
 ### Plugin settings
 
-| CustomOption                   | Type                   | Default       | Description                                                   |
-| ------------------------------ | ---------------------- | ------------- | ------------------------------------------------------------- |
-| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.               | 
-| EnableIntegrationButtonDetails | bool                   | false         | Parameters to display or not more infos in the plugin button. | 
-| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.        | 
-| EnableIntegrationListLanguages | bool                   | false         | Settings to display or not the list of supported languages.   | 
+| CustomOption                               | Type      | Default       | Description                                                           |
+| ------------------------------------------ | --------- | ------------- | --------------------------------------------------------------------- |
+| EnableIntegrationButton                    | bool      | false         | Parameters to display or not the plugin button.                       | 
+| EnableIntegrationButtonDetails             | bool      | false         | Parameters to display or not more infos in the plugin button.         | 
+| EnableIntegrationViewItem                  | bool      | false         | Parameters to display or not a simple item games list.                | 
+| IntegrationShowProgressBar                 | bool      | false         | Parameters to display or not the plugin progress bar.                 | 
+| IntegrationShowAchievementsCompact         | bool      | false         | Parameters to display or not the plugin list compact.                 | 
+| IntegrationShowAchievementsCompactUnlocked | bool      | false         | Parameters to display or not the plugin list compact with unlocked.   | 
+| IntegrationShowAchievementsCompactLocked   | bool      | false         | Parameters to display or not the plugin list compact with locked.     | 
+| IntegrationShowGraphic                     | bool      | false         | Parameters to display or not the plugin chart with unlocked.          | 
+| IntegrationShowUserStats                   | bool      | false         | Parameters to display or not the plugin list with user game stats.    | 
+| IntegrationShowAchievements                | bool      | false         | Parameters to display or not the plugin list with all achievements.   | 
 
 ### Plugin data for game selected
 
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
 | HasData                        | bool                   | false         | Indicates if the game has data.                             | 
-| HasNativeSupport               | bool                   | false         | Indicates if the game support the native language.          | 
-| ListNativeSupport              | List<Localization>     | List empty    | [details](https://github.com/Lacro59/playnite-checklocalizations-plugin/blob/674ac39820fdbc8c82357cc9e20ff05be6faa5ef/Models/Localization.cs#L19) | 
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#theme-integration)
 
