@@ -24,6 +24,11 @@ The _SourceName_ for the plugin is **SuccessStory**
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
 | HasData                        | bool                   | false         | Indicates if the game has data.                             | 
+| Is100Percent                   | bool                   | false         | Indicates if all achievements are unlocked.                 | 
+| Unlocked                       | int                    | 0             | Count of unlocked achievements.                             | 
+| Locked                         | int                    | 0             | Count of locked achievements.                               | 
+| Total                          | int                    | 0             | Count total of achievements.                                | 
+| ListAchievements               | List                   | List.Empty    | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/Playnite9/Models/ListAchievements.cs) |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#theme-integration)
 
