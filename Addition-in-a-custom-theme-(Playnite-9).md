@@ -11,13 +11,13 @@ The _SourceName_ for the plugin is **SuccessStory**
 | EnableIntegrationButton                    | bool      | false         | Parameters to display or not the plugin button.                       | 
 | EnableIntegrationButtonDetails             | bool      | false         | Parameters to display or not more infos in the plugin button.         | 
 | EnableIntegrationViewItem                  | bool      | false         | Parameters to display or not a simple item games list.                | 
-| IntegrationShowProgressBar                 | bool      | false         | Parameters to display or not the plugin progress bar.                 | 
-| IntegrationShowAchievementsCompact         | bool      | false         | Parameters to display or not the plugin list compact.                 | 
-| IntegrationShowAchievementsCompactUnlocked | bool      | false         | Parameters to display or not the plugin list compact with unlocked.   | 
-| IntegrationShowAchievementsCompactLocked   | bool      | false         | Parameters to display or not the plugin list compact with locked.     | 
-| IntegrationShowGraphic                     | bool      | false         | Parameters to display or not the plugin chart with unlocked.          | 
-| IntegrationShowUserStats                   | bool      | false         | Parameters to display or not the plugin list with user game stats.    | 
-| IntegrationShowAchievements                | bool      | false         | Parameters to display or not the plugin list with all achievements.   | 
+| EnableIntegrationProgressBar               | bool      | false         | Parameters to display or not the plugin progress bar.                 | 
+| EnableIntegrationCompact                   | bool      | false         | Parameters to display or not the plugin list compact.                 | 
+| EnableIntegrationCompactLocked             | bool      | false         | Parameters to display or not the plugin list compact with unlocked.   | 
+| EnableIntegrationCompactUnlocked           | bool      | false         | Parameters to display or not the plugin list compact with locked.     | 
+| EnableIntegrationChart                     | bool      | false         | Parameters to display or not the plugin chart with unlocked.          | 
+| EnableIntegrationUserStats                 | bool      | false         | Parameters to display or not the plugin list with user game stats.    | 
+| EnableIntegrationList                      | bool      | false         | Parameters to display or not the plugin list with all achievements.   | 
 
 ### Plugin data for game selected
 
