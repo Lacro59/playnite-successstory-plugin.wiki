@@ -1,7 +1,7 @@
 1. Get your _User ID_ in emulator.  
 ![](https://i.imgur.com/WlTtSsM.png)
 
-2. Localize the folder with the user data.  
+2. Find the folder with the user data.  
 ![](https://i.imgur.com/8yoq0SF.png)
 
 3. Set this folder in plugin settings.
