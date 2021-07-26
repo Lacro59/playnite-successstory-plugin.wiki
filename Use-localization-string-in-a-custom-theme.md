@@ -13,7 +13,7 @@ It's possible to associate with a converter for auto-hide when the plugin is not
    Converter={converters:StringNullOrEmptyToVisibilityConverter}}"/>
 ```
 
-**Warnings**
+**Warnings**  
 The localization file is keep with the Playnite toolbox.
 But there is no impact because it is not used.
 ![](https://i.imgur.com/ZpT4V9r.png)
