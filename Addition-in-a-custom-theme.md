@@ -18,6 +18,7 @@ The _SourceName_ for the plugin is **SuccessStory**
 | EnableIntegrationChart                     | bool      | false         | Parameters to display or not the plugin chart with unlocked.          | 
 | EnableIntegrationUserStats                 | bool      | false         | Parameters to display or not the plugin list with user game stats.    | 
 | EnableIntegrationList                      | bool      | false         | Parameters to display or not the plugin list with all achievements.   | 
+| UseUltraRare                               | bool      | false         | Parameters to display or not the ultra rare achievements.             | 
 
 ### Plugin data for game selected
 
@@ -25,6 +26,10 @@ The _SourceName_ for the plugin is **SuccessStory**
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
 | HasData                        | bool                   | false         | Indicates if the game has data.                             | 
 | Is100Percent                   | bool                   | false         | Indicates if all achievements are unlocked.                 | 
+| Common                         | AchRaretyStats         | empty         | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/AchRaretyStats.cs) |
+| NoCommon                       | AchRaretyStats         | empty         | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/AchRaretyStats.cs) |
+| Rare                           | AchRaretyStats         | empty         | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/AchRaretyStats.cs) |
+| UltraRare                      | AchRaretyStats         | empty         | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/AchRaretyStats.cs) |
 | Unlocked                       | int                    | 0             | Count of unlocked achievements.                             | 
 | Locked                         | int                    | 0             | Count of locked achievements.                               | 
 | Total                          | int                    | 0             | Count total of achievements.                                | 
