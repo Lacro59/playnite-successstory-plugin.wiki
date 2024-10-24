@@ -37,6 +37,8 @@ The _SourceName_ for the plugin is **SuccessStory**
 | Percent                        | int                    | 0             | Percent of unlocked.                                        | 
 | EstimateTimeToUnlock           | string                 | string.Empty  | Estimate time to full unlock.                               | 
 | ListAchievements               | List                   | List.Empty    | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/Achievements.cs) |
+| ListAchUnlockDateAsc           | List                   | List.Empty    | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/Achievements.cs) |
+| ListAchUnlockDateDesc          | List                   | List.Empty    | [details](https://github.com/Lacro59/playnite-successstory-plugin/blob/master/source/Models/Achievements.cs) |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
