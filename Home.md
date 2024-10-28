@@ -3,6 +3,7 @@
 
 ## Configuration
 * [Configure Steam](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-Steam)
+* [Configure Epic Game](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-Epic)
 * [Configure RetroAchievements](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-RetroAchievements)
 * [Configure  RPCS3](https://github.com/Lacro59/playnite-successstory-plugin/wiki/Configure-RPCS3)
 
